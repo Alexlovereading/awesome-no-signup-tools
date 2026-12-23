@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-128)]()
+[![Entries](https://img.shields.io/badge/entries-129)]()
 
-> No sign-up tools: 128 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 129 free online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 126 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 129 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (26)
 - [Convert and Fix](#convert-and-fix) (20)
-- [Quick Utilities](#quick-utilities) (82)
+- [Quick Utilities](#quick-utilities) (83)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -155,8 +155,11 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Free Tools AI](https://freetoolsai.site/) | 45 free browser tools for PDF, image, calculators and QR codes, no sign-up, no watermark, nothing uploaded |
 | [DistriScope](https://distriscope.com/) | Free statistics workspace for probability distributions and hypothesis tests, no sign-up, runs in the browser |
 | [BTCMox Fractional Kelly Calculator](https://www.btcmox.com/fractional-kelly-calculator/) | Compare fractional Kelly results and allocation caps in the browser without signing up |
-| [Commission Split Calculator](https://realtorsmatch.com/real-estate-commission-split-calculator) | See what a US real estate agent keeps from one closing after the broker split, cap, referral fee and transaction fee, no sign-up |
+| [Commission Split Calculator](https://realtorsmatch.com/real-estate-commission-split-calculator) | See what a US real estate agent keeps from one closing after the broker split, cap, referral fee and transaction fee, no 
 
+sign-up |
+
+| [Brisk Atlas](https://briskatlas.com/) | Free supplier scorecard and vendor comparison matrix with weighted criteria, pass/fail must-have gates, weight breakpoint analysis and Excel/CSV templates, no sign-up |
 ## Related Lists
 
 - [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
