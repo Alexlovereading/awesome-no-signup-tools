@@ -154,6 +154,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Free Tools AI](https://freetoolsai.site/) | 45 free browser tools for PDF, image, calculators and QR codes, no sign-up, no watermark, nothing uploaded |
 | [DistriScope](https://distriscope.com/) | Free statistics workspace for probability distributions and hypothesis tests, no sign-up, runs in the browser |
 | [BTCMox Fractional Kelly Calculator](https://www.btcmox.com/fractional-kelly-calculator/) | Compare fractional Kelly results and allocation caps in the browser without signing up |
+| [Commission Split Calculator](https://realtorsmatch.com/real-estate-commission-split-calculator) | See what a US real estate agent keeps from one closing after the broker split, cap, referral fee and transaction fee, no sign-up |
 
 ## Related Lists
 
