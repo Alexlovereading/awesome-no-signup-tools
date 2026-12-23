@@ -45,6 +45,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [aiclip](https://clippingaifree.com/) | Clip long videos into 9:16 shorts in your browser with audio-peak detection, zero uploads, no watermark, and desktop FFmpeg export commands - free, no account |
 | [OnionSketch](https://onionsketch.com/) | Free 2D hand-drawn animation maker in the browser with onion skin and GIF or MP4 export, no account needed |
 | [Bingo Print Kit](https://www.bingoprintkit.com/) | Free custom bingo card generator for words or pictures with printable US Letter and A4 PDF export, no sign-up |
+| [Tablefern](https://tablefern.com/) | Free wedding seating chart planner with round, long and head tables, keep-apart rules, Excel/CSV import and printable charts and place cards, no sign-up, guest list stays in the browser |
 
 ## Convert and Fix
 | Tool | What it does |
