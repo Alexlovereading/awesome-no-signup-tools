@@ -165,6 +165,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Toolblip](https://toolblip.com/) | 440 free tools in your browser, JSON, Base64, QR codes and more, no sign-up, nothing uploaded |
 | [PokerEFX](https://pokerefx.com/en/) | Free tournament poker study tools: preflop and push/fold charts, hand simulator, replayer, and equity, ICM and pot odds calculators, no sign-up, no real-money play |
 | [Filz Online File Uploader](https://filz.io/file-upload) | Upload files or folders and get a shareable link, with up to 50 MB total for guests and links that expire after 72 hours |
+| [Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator) | Shows the Stripe fee and effective rate for a payment, or what to charge to receive a set amount, in six regions |
 ## Related Lists
 
 - [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
