@@ -165,6 +165,7 @@ sign-up |
 | [SmallCalculators](https://smallcalculators.com/) | 114 free calculators and tools for money, time, text, images and PDFs, no sign-up, runs in your browser |
 | [Freetools](https://freetools.anwaardigital.com/) | 129 free browser tools for PDF, image, text and SEO, no sign-up, files stay in your browser |
 | [Toolblip](https://toolblip.com/) | 440 free tools in your browser, JSON, Base64, QR codes and more, no sign-up, nothing uploaded |
+| [PokerEFX](https://pokerefx.com/en/) | Free tournament poker study tools: preflop and push/fold charts, hand simulator, replayer, and equity, ICM and pot odds calculators, no sign-up, no real-money play |
 ## Related Lists
 
 - [awesome-free-dev-tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - Free developer tools, no credit card required
