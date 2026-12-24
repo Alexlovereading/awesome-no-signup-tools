@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-138)]()
+[![Entries](https://img.shields.io/badge/entries-139)]()
 
-> No sign-up tools: 138 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 139 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 138 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 139 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (26)
-- [Convert and Fix](#convert-and-fix) (20)
+- [Convert and Fix](#convert-and-fix) (21)
 - [Quick Utilities](#quick-utilities) (92)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -70,6 +70,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) | Convert A, B, C, US and envelope paper sizes and get exact pixel dimensions at 72–600 DPI in the browser, no signup. |
 | [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SubRip (.srt) and WebVTT (.vtt) subtitles both ways, shift cue timestamps in milliseconds, auto-time plain scripts, extract HTML transcripts and plan WCAG 2.2 audio-description pauses in the browser, no sign-up |
 | [CarveRelief Lithophane Maker](https://carverelief.com/tools/lithophane-maker) | Turn a photo into a flat or curved lithophane and download the STL for 3D printing |
+| [Madosuite](https://madosuite.com) | 372 free file tools for PDF, images, video and Office that run in your browser, nothing uploaded, no sign-up |
 
 ## Quick Utilities
 | Tool | What it does |
