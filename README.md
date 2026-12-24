@@ -146,6 +146,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Proof of Rent](https://proofofrent.com/) | Free rent receipt generator for landlords and tenants, no sign-up, no watermark, works entirely in the browser, print or save as PDF |
 | [UTM Builder](https://www.utm.bz/) | Free UTM link generator with bulk builder, checker, cleaner and QR codes, no sign-up, links saved in your browser |
 | [B2B Influencers](https://b2binfluencer.marketing/) | Search for creators, newsletters and podcasts by name or topic and check past brand mentions, free without signing up |
+| [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) | Search LinkedIn and Meta ads by brand or keyword and filter by format |
 | [EveryTool.One](https://everytool.one) | 10,606 free browser tools for PDFs, images, data, text and more, no sign-up, no daily limit, nothing uploaded, works offline |
 | [PocketKit](https://pocketkit-tools.github.io/tools/) | 28 free browser tools for screenshots, EXIF removal, CSV, subtitles, ZIP and Notion exports, no sign-up, nothing uploaded, works offline |
 | [Detect AI Media](https://www.detectaimedia.com/) | Free AI content detector for images, video, voice and music, no sign-up, files never leave the browser |
