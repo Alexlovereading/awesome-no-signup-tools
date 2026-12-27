@@ -50,6 +50,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [CutPath Stencil Maker](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/) | Type text or drop a picture, adds the bridges that hold loose middles in place and saves an SVG or DXF in inches, free with no sign-up |
 | [ProjectionMaps Studio](https://projectionmaps.com/) | Fit pictures and video to a wall, box or house front for projection mapping and export a silent MP4, free in the browser with no sign-up |
 | [Paint Mixing Game](https://colormatchinggame.io/paint-mixing-game) | Subtractive 6-tube Kubelka-Munk browser paint mixer with 40 starter recipes, live Hex/CIELAB readouts, reverse Hex-to-paint solver, and RYB/HSL color wheel, free with no sign-up |
+| [DokSam](https://doksam.ru/) | Make a PDF invoice with a Russian GOST payment QR code, plus acts, contracts and receipts for self-employed workers in Russia, no sign-up, documents are generated in the browser |
 
 ## Convert and Fix
 | Tool | What it does |
