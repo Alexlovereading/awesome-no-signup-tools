@@ -52,6 +52,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Paint Mixing Game](https://colormatchinggame.io/paint-mixing-game) | Subtractive 6-tube Kubelka-Munk browser paint mixer with 40 starter recipes, live Hex/CIELAB readouts, reverse Hex-to-paint solver, and RYB/HSL color wheel, free with no sign-up |
 | [DokSam](https://doksam.ru/) | Make a PDF invoice with a Russian GOST payment QR code, plus acts, contracts and receipts for self-employed workers in Russia, no sign-up, documents are generated in the browser |
 | [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
+| [UltraTextGen](https://ultratextgen.com/) | Convert text into copyable Unicode styles for profiles and messages, free with ads and no sign-up |
 
 ## Convert and Fix
 | Tool | What it does |
