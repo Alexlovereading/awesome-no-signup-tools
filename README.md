@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-163)]()
+[![Entries](https://img.shields.io/badge/entries-166)]()
 
-> No sign-up tools: 163 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 166 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 163 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 166 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
-- [Edit and Create](#edit-and-create) (30)
+- [Edit and Create](#edit-and-create) (31)
 - [Convert and Fix](#convert-and-fix) (22)
-- [Quick Utilities](#quick-utilities) (111)
+- [Quick Utilities](#quick-utilities) (113)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -50,6 +50,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [CutPath Stencil Maker](https://rel8ble.github.io/cutpath/stencil-svg-for-cricut/) | Type text or drop a picture, adds the bridges that hold loose middles in place and saves an SVG or DXF in inches, free with no sign-up |
 | [ProjectionMaps Studio](https://projectionmaps.com/) | Fit pictures and video to a wall, box or house front for projection mapping and export a silent MP4, free in the browser with no sign-up |
 | [Paint Mixing Game](https://colormatchinggame.io/paint-mixing-game) | Subtractive 6-tube Kubelka-Munk browser paint mixer with 40 starter recipes, live Hex/CIELAB readouts, reverse Hex-to-paint solver, and RYB/HSL color wheel, free with no sign-up |
+| [DokSam](https://doksam.ru/) | Make a PDF invoice with a Russian GOST payment QR code, plus acts, contracts and receipts for self-employed workers in Russia, no sign-up, documents are generated in the browser |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -173,6 +174,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [PokerEFX](https://pokerefx.com/en/) | Free tournament poker study tools: preflop and push/fold charts, hand simulator, replayer, and equity, ICM and pot odds calculators, no sign-up, no real-money play |
 | [Filz Online File Uploader](https://filz.io/file-upload) | Upload files or folders and get a shareable link, with up to 50 MB total for guests and links that expire after 72 hours |
 | [Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator) | Shows the Stripe fee and effective rate for a payment, or what to charge to receive a set amount, in six regions |
+| [Order Check](https://lz020316.github.io/order-check/) | Compare order and shipment CSV files by SKU, combine split shipments and export the discrepancies without uploading your files |
 | [True Cost Calculator](https://isitworthbuying.org/tools/true-cost-calculator/) | Compare sticker price, shipping, checkout upsells, annual fees, return-shipping risk, and 3-year ownership costs against retail alternatives in the browser, no sign-up |
 | [robbi.work](https://robbi.work) | Search jobs in 15 countries without an account, with links to the original ads |
 | [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) | Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even per sale. No sign-up. Disclosure: I maintain this tool. |
@@ -192,6 +194,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [ToolBoro](https://www.toolboro.com) | 15 free client-side calculators and micro-tools for finance, health, text and developers, no sign-up, nothing uploaded |
 | [FreeToolZones](https://freetoolzones.com/) | 500 free browser tools for images, PDFs, text and calculators across 25 categories, no sign-up, no watermark |
 | [UtilOrb](https://utilorb.vercel.app/) | 55 free browser tools for PDFs, images, text and developers that run on your device, no sign-up, no uploads, no daily caps |
+| [BuzzerDeck Printable Trivia Answer Sheet](https://buzzerdeck.com/printable-trivia-answer-sheet) | Generate ink-saving US Letter and A4 team answer sheets and 16-team host score grids with instant PDF print or standalone HTML download, no account required. |
 | [InvoiceVan cleaning calculator](https://invoicevan.com/house-cleaning-cost-calculator) | Compare a standard clean with a move-out clean for the same home, no account, card or installation needed |
 
 ## Related Lists
