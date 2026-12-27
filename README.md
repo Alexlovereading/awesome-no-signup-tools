@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-166)]()
+[![Entries](https://img.shields.io/badge/entries-170)]()
 
-> No sign-up tools: 166 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 170 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 166 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 170 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
-- [Edit and Create](#edit-and-create) (31)
+- [Edit and Create](#edit-and-create) (32)
 - [Convert and Fix](#convert-and-fix) (22)
-- [Quick Utilities](#quick-utilities) (113)
+- [Quick Utilities](#quick-utilities) (116)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -51,6 +51,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [ProjectionMaps Studio](https://projectionmaps.com/) | Fit pictures and video to a wall, box or house front for projection mapping and export a silent MP4, free in the browser with no sign-up |
 | [Paint Mixing Game](https://colormatchinggame.io/paint-mixing-game) | Subtractive 6-tube Kubelka-Munk browser paint mixer with 40 starter recipes, live Hex/CIELAB readouts, reverse Hex-to-paint solver, and RYB/HSL color wheel, free with no sign-up |
 | [DokSam](https://doksam.ru/) | Make a PDF invoice with a Russian GOST payment QR code, plus acts, contracts and receipts for self-employed workers in Russia, no sign-up, documents are generated in the browser |
+| [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -195,6 +196,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | [FreeToolZones](https://freetoolzones.com/) | 500 free browser tools for images, PDFs, text and calculators across 25 categories, no sign-up, no watermark |
 | [UtilOrb](https://utilorb.vercel.app/) | 55 free browser tools for PDFs, images, text and developers that run on your device, no sign-up, no uploads, no daily caps |
 | [BuzzerDeck Printable Trivia Answer Sheet](https://buzzerdeck.com/printable-trivia-answer-sheet) | Generate ink-saving US Letter and A4 team answer sheets and 16-team host score grids with instant PDF print or standalone HTML download, no account required. |
+| [InvoiceVan cleaning calculator](https://invoicevan.com/house-cleaning-cost-calculator) | Compare a standard clean with a move-out clean for the same home, no account, card or installation needed |
+| [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
+| [WenTool](https://daya82.github.io/wentool/) | 161 free bilingual browser tools for images, PDFs, text and developers, no sign-up, nothing uploaded |
 | [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) | Score any web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a shareable report, free, no sign-up |
 
 ## Related Lists
