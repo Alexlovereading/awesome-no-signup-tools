@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-173)]()
+[![Entries](https://img.shields.io/badge/entries-178)]()
 
-> No sign-up tools: 173 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 178 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 173 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 178 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (33)
-- [Convert and Fix](#convert-and-fix) (23)
-- [Quick Utilities](#quick-utilities) (117)
+- [Convert and Fix](#convert-and-fix) (24)
+- [Quick Utilities](#quick-utilities) (121)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -99,7 +99,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed |
-| [Staila llms.txt Generator](https://staila.app/llms-txt-generator?utm_source=github-amardeep&utm_medium=github&utm_campaign=staila) | Enter a website and get an llms.txt file built from its sitemap, page titles and descriptions, free with no sign-up |
+| [Staila llms.txt Generator](https://staila.app/llms-txt-generator) | Enter a website and get an llms.txt file built from its sitemap, page titles and descriptions, free with no sign-up |
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
 | [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly - no sign-up, nothing to install |
 | [Digit Foundry Tools](https://digitfoundry.co.uk/tools/) | Free browser SEO and website checker tools with no sign-up |
