@@ -205,6 +205,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
 | [WenTool](https://daya82.github.io/wentool/) | 161 free bilingual browser tools for images, PDFs, text and developers, no sign-up, nothing uploaded |
 | [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) | Score any web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a shareable report, free, no sign-up |
+| [RFP IQ](https://rfpiq.ai/) | Turn an E-Rate district bid PDF or pasted text into a free Excel compliance checklist with no account; optional human review is paid |
 
 ## Related Lists
 
