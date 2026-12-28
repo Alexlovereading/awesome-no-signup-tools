@@ -80,6 +80,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Madosuite](https://madosuite.com) | 372 free file tools for PDF, images, video and Office that run in your browser, nothing uploaded, no sign-up |
 | [Filenoodle](https://filenoodle.com/) | Free browser-based PDF, image and everyday tools that process files locally, with no account and no ads |
 | [Zetrenoid](https://zetrenoid.com/) | Clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no account needed |
+| [Devopics CSV to Excel](https://devopics.com/tools/csv-to-excel/) | Convert CSV to XLSX locally in the browser while preserving leading zeros and 16-digit IDs as text and neutralizing spreadsheet formulas, no sign-up |
 
 
 ## Quick Utilities
@@ -98,6 +99,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed |
+| [Staila llms.txt Generator](https://staila.app/llms-txt-generator?utm_source=github-amardeep&utm_medium=github&utm_campaign=staila) | Enter a website and get an llms.txt file built from its sitemap, page titles and descriptions, free with no sign-up |
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
 | [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly - no sign-up, nothing to install |
 | [Digit Foundry Tools](https://digitfoundry.co.uk/tools/) | Free browser SEO and website checker tools with no sign-up |
@@ -183,6 +185,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) | Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even per sale. No sign-up. Disclosure: I maintain this tool. |
 | [SimpleLedger Texas Justice Court Deadline Calculator](https://simpleledger-guides.pages.dev/kit-tools/texas-justice-court-deadline-calculator/) | Works out the answer, post-judgment motion and appeal dates for a Texas justice court case under TRCP 500-507, in the browser with no sign-up |
 | [LittleTool](https://littletool.com/) | Free browser-local tools for fiction and web serial authors - prose revision, word count, AO3 formatting, LitRPG calculators and name generators, no sign-up |
+| [Sofia Instagram Counter](https://www.sofia-post.com/en/tools/character-counter/instagram) | Count caption characters, hashtags and mentions against Instagram limits directly in the browser |
 | [efifi](https://efifi.com/) | Compare 2026 US after-tax yields of ETFs, T-bills and savings by state, income and filing status, no sign-up |
 | [SoundTestHQ Audio Quality Test](https://soundtesthq.com/audio-quality-test) | Inspect local WAV, FLAC, and MP3 files in browser RAM for peak dBFS, clipping, and 4096-pt FFT spectral cutoff (plus a blind A/B listening quiz) - no upload, no sign-up |
 | [The Audio Stuff Mic Test](https://theaudiostuff.com/tools/mic-test/) | Check a microphone before a call or recording: live level in dBFS, noise floor, clipping and mains hum, plus playback of a test take - nothing uploaded, no sign-up |
@@ -203,6 +206,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [WenTool](https://daya82.github.io/wentool/) | 161 free bilingual browser tools for images, PDFs, text and developers, no sign-up, nothing uploaded |
 | [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) | Score any web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a shareable report, free, no sign-up |
 | [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) | Builds an AI agent permission matrix and approval policy for finance teams: what the agent may do alone, what needs a person's approval and amount limits, no sign-up |
+| [RFP IQ](https://rfpiq.ai/) | Turn an E-Rate district bid PDF or pasted text into a free Excel compliance checklist with no account; optional human review is paid |
 
 ## Related Lists
 
