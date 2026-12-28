@@ -99,6 +99,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Hookdeck Inspect](https://inspect.hookdeck.com) | Free webhook test URLs with no account |
 | [StagePeek](https://stagepeek.live/) | Preview 2D & 3D concert seat views across 201 venues, no sign-up |
 | [CodaOne](https://codaone.ai/) | Detect AI-generated text instantly, no account needed |
+| [Staila llms.txt Generator](https://staila.app/llms-txt-generator?utm_source=github-amardeep&utm_medium=github&utm_campaign=staila) | Enter a website and get an llms.txt file built from its sitemap, page titles and descriptions, free with no sign-up |
 | [UtilVox](https://utilvox.com/) | 170+ free online tools for PDF, image, calculator and developer tasks, no sign-up required |
 | [Ant Games](https://antgames.ai/) | Play 4 free original browser games (3D warship builder, bridge physics sim, arena brawler, space roguelite) instantly - no sign-up, nothing to install |
 | [Digit Foundry Tools](https://digitfoundry.co.uk/tools/) | Free browser SEO and website checker tools with no sign-up |
