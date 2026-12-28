@@ -201,6 +201,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [InvoiceVan cleaning calculator](https://invoicevan.com/house-cleaning-cost-calculator) | Compare a standard clean with a move-out clean for the same home, no account, card or installation needed |
 | [DevPocketKnife](https://devpocketknife.com/) | Free browser tools for JSON, JWT, regex, images and PDFs, no sign-up, nothing uploaded, works offline |
 | [WenTool](https://daya82.github.io/wentool/) | 161 free bilingual browser tools for images, PDFs, text and developers, no sign-up, nothing uploaded |
+| [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) | Score any web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a shareable report, free, no sign-up |
 
 ## Related Lists
 
