@@ -2,17 +2,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-no-signup-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-178)]()
+[![Entries](https://img.shields.io/badge/entries-180)]()
 
-> No sign-up tools: 178 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
+> No sign-up tools: 180 online tools you can use instantly - no account, no sign-up, no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Everyone hates creating an account just to convert a file or remove a background. This list collects 178 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
+Everyone hates creating an account just to convert a file or remove a background. This list collects 180 free browser tools that work the moment you open them - no account, no sign-up, no credit card - covering photo editing, file conversion and everyday utilities. Each entry is verified to work without signing up before it is listed.
 
 ## Contents
 - [Edit and Create](#edit-and-create) (33)
 - [Convert and Fix](#convert-and-fix) (24)
-- [Quick Utilities](#quick-utilities) (121)
+- [Quick Utilities](#quick-utilities) (123)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -207,6 +207,8 @@ Everyone hates creating an account just to convert a file or remove a background
 | [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) | Score any web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a shareable report, free, no sign-up |
 | [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) | Builds an AI agent permission matrix and approval policy for finance teams: what the agent may do alone, what needs a person's approval and amount limits, no sign-up |
 | [RFP IQ](https://rfpiq.ai/) | Turn an E-Rate district bid PDF or pasted text into a free Excel compliance checklist with no account; optional human review is paid |
+| [DevBench](https://www.devbench.co.in/) | 190+ free browser developer tools for JSON, JWT, regex, hashing and PDFs, no sign-up, nothing uploaded |
+| [/slashutils](https://slashutils.com) | 70+ free browser tools for PDFs, finance, dev secrets and documents that run 100% locally, no sign-up, no uploads, works offline |
 
 ## Related Lists
 
