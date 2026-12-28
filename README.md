@@ -80,6 +80,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Madosuite](https://madosuite.com) | 372 free file tools for PDF, images, video and Office that run in your browser, nothing uploaded, no sign-up |
 | [Filenoodle](https://filenoodle.com/) | Free browser-based PDF, image and everyday tools that process files locally, with no account and no ads |
 | [Zetrenoid](https://zetrenoid.com/) | Clean, validate, merge, split and convert CSV, Excel, JSONL, Parquet and SQLite files, no account needed |
+| [Devopics CSV to Excel](https://devopics.com/tools/csv-to-excel/) | Convert CSV to XLSX locally in the browser while preserving leading zeros and 16-digit IDs as text and neutralizing spreadsheet formulas, no sign-up |
 
 
 ## Quick Utilities
