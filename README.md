@@ -22,6 +22,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | --- | --- |
 | [Photopea](https://www.photopea.com/) | Edit PSD files in the browser, no account |
 | [Excalidraw](https://excalidraw.com/) | Hand-drawn style diagrams, starts instantly |
+| [SoundboardTap](https://soundboardtap.com/) | Build a 12-pad browser soundboard and export synthesized cues as WAV files without signing up. |
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
 | [Remove.bg](https://www.remove.bg/) | Remove image backgrounds in one click |
 | [Coolors](https://coolors.co/) | Generate colour palettes instantly |
