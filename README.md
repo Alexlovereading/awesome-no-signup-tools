@@ -22,7 +22,9 @@ Everyone hates creating an account just to convert a file or remove a background
 | --- | --- |
 | [Photopea](https://www.photopea.com/) | Edit PSD files in the browser, no account |
 | [Excalidraw](https://excalidraw.com/) | Hand-drawn style diagrams, starts instantly |
+| [SoundboardTap](https://soundboardtap.com/) | Build a 12-pad browser soundboard and export synthesized cues as WAV files without signing up. |
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
+| [KaomojiCopy](https://kaomojicopy.org/) | Assemble a Japanese text face or copy an existing one as Unicode text, without an account or credits |
 | [Remove.bg](https://www.remove.bg/) | Remove image backgrounds in one click |
 | [Coolors](https://coolors.co/) | Generate colour palettes instantly |
 | [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser - no upload, no account, no watermark |
@@ -53,6 +55,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [DokSam](https://doksam.ru/) | Make a PDF invoice with a Russian GOST payment QR code, plus acts, contracts and receipts for self-employed workers in Russia, no sign-up, documents are generated in the browser |
 | [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
 | [UltraTextGen](https://ultratextgen.com/) | Convert text into copyable Unicode styles for profiles and messages, free with ads and no sign-up |
+| [Fake Text Message Maker](https://faketextmessagemaker.com/) | Write a fictional phone chat and save it as a PNG or a typing MP4 with no watermark, free with no sign-up |
 
 ## Convert and Fix
 | Tool | What it does |
@@ -87,6 +90,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | Tool | What it does |
 | --- | --- |
 | [SpinWheelSocial](https://spinwheelsocial.com/) | Pick a participant from a class roster or a giveaway entrant on a custom wheel without creating an account. |
+| [GradeCalculator.top](https://gradecalculator.top/) | Calculate weighted course grades and final-exam score targets locally without an account. |
 | [temp-mail.org](https://temp-mail.org/) | A disposable inbox in one click |
 | [wordcounter.net](https://wordcounter.net/) | Count words and characters as you type |
 | [Text Tool Shed](https://texttoolshed.com/) | Count words, clean pasted text and compare drafts in a browser without signing up |
@@ -210,6 +214,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [RFP IQ](https://rfpiq.ai/) | Turn an E-Rate district bid PDF or pasted text into a free Excel compliance checklist with no account; optional human review is paid |
 | [DevBench](https://www.devbench.co.in/) | 190+ free browser developer tools for JSON, JWT, regex, hashing and PDFs, no sign-up, nothing uploaded |
 | [/slashutils](https://slashutils.com) | 70+ free browser tools for PDFs, finance, dev secrets and documents that run 100% locally, no sign-up, no uploads, works offline |
+| [WithCalculator](https://withcalculator.com/) | Free browser calculators for 3D print cost, filament length, selling price and clay shrinkage, with no sign-up |
 
 ## Related Lists
 
