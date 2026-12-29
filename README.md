@@ -24,6 +24,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [Excalidraw](https://excalidraw.com/) | Hand-drawn style diagrams, starts instantly |
 | [SoundboardTap](https://soundboardtap.com/) | Build a 12-pad browser soundboard and export synthesized cues as WAV files without signing up. |
 | [tldraw](https://www.tldraw.com/) | A tiny whiteboard you can just open and draw on |
+| [KaomojiCopy](https://kaomojicopy.org/) | Assemble a Japanese text face or copy an existing one as Unicode text, without an account or credits |
 | [Remove.bg](https://www.remove.bg/) | Remove image backgrounds in one click |
 | [Coolors](https://coolors.co/) | Generate colour palettes instantly |
 | [GetResizer](https://getresizer.com) | Resize, compress and convert images fully in-browser - no upload, no account, no watermark |
