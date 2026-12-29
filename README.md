@@ -86,6 +86,7 @@ Everyone hates creating an account just to convert a file or remove a background
 ## Quick Utilities
 | Tool | What it does |
 | --- | --- |
+| [GradeCalculator.top](https://gradecalculator.top/) | Calculate weighted course grades and final-exam score targets locally without an account. |
 | [temp-mail.org](https://temp-mail.org/) | A disposable inbox in one click |
 | [wordcounter.net](https://wordcounter.net/) | Count words and characters as you type |
 | [Text Tool Shed](https://texttoolshed.com/) | Count words, clean pasted text and compare drafts in a browser without signing up |
